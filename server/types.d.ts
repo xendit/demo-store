@@ -2,7 +2,7 @@ type Currency = "IDR" | "PHP" | "THB" | "SGD" | "VND" | "HKD";
 
 type PostCheckoutPayload = {
   flow: "pay" | "save" | "pay_save" | "subscription";
-  integration: "session" | "components" | "invoice";
+  integration: "session" | "components";
   currency: Currency;
   cart: Array<{
     id: number;
@@ -16,8 +16,4 @@ type PaymentLinkSession = {
 
 type ComponentsSession = {
   components_sdk_key: string;
-};
-
-type Invoice = {
-  invoice_url: string;
 };

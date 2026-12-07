@@ -7,7 +7,6 @@ import helmet from "helmet";
 import config from "./config";
 import makeSessionForPaymentLink from "./integrations/payment-link";
 import makeSessionForComponents from "./integrations/components";
-import makeInvoice from "./integrations/invoice";
 import { checkoutRateLimiter } from "./rate-limit";
 
 const app = express();
@@ -63,12 +62,6 @@ app.post(
           res.status(200).send({
             components_sdk_key: componentsSession.components_sdk_key,
           });
-          break;
-        }
-
-        case "invoice": {
-          const invoice = await makeInvoice(data, apiKey);
-          res.status(200).send({ checkout_url: invoice.invoice_url });
           break;
         }
 
