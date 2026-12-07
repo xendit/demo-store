@@ -4,20 +4,15 @@ A comprehensive demo application showcasing Xendit's payment integrations across
 
 [Try the live demo](https://demo-store.xendit.co)
 
-
 ## Refer to these examples when developing your own integration
 
 - Server guide - [`server/integrations/README.md`](server/integrations/README.md)
 - Sessions API - Components
-    - Serverside - [`server/integrations/components.ts`](server/integrations/components.ts)
-    - Frontend - [`src/integrations/XenditComponents.tsx`](src/integrations/XenditComponents.tsx)
-    - Components Frontend guide - [`src/integrations/README.md`](src/integrations/README.md)
+  - Serverside - [`server/integrations/components.ts`](server/integrations/components.ts)
+  - Frontend - [`src/integrations/XenditComponents.tsx`](src/integrations/XenditComponents.tsx)
+  - Components Frontend guide - [`src/integrations/README.md`](src/integrations/README.md)
 - Sessions API - Payment Links
-    - Serverside - [`server/integrations/payment-link.ts`](server/integrations/payment-link.ts)
-- Invoice API - Payment Links
-    - Serverside - [`server/integrations/invoice.ts`](server/integrations/invoice.ts)
-
-
+  - Serverside - [`server/integrations/payment-link.ts`](server/integrations/payment-link.ts)
 
 ## Documentation Links
 
@@ -41,8 +36,3 @@ A comprehensive demo application showcasing Xendit's payment integrations across
 - [One-Time Payment](https://docs.xendit.co/docs/components-one-time-payment)
 - [Saving Payment Method](https://docs.xendit.co/docs/components-save-payment-method)
 - [Pay and Save](https://docs.xendit.co/docs/pay-and-save-3)
-
-### Invoice API
-
-- [Create Invoice](https://archive.developers.xendit.co/api-reference/#create-invoice)
-

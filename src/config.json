@@ -34,12 +34,6 @@
       "title": "Sessions - Xendit Components",
       "description": "Use your own checkout page with our Payment Components.",
       "supportsFlows": ["pay", "save", "pay_save", "subscription"]
-    },
-    {
-      "value": "invoice",
-      "title": "Payment Link (Legacy)",
-      "description": "Our old checkout page. We don't recommend using this for new integrations.",
-      "supportsFlows": ["pay"]
     }
   ],
   "docsLinks": [
@@ -82,11 +76,6 @@
       "flow": "subscription",
       "integration": "components",
       "url": "https://docs.xendit.co/docs/how-subscriptions-work"
-    },
-    {
-      "flow": "pay",
-      "integration": "invoice",
-      "url": "https://archive.docs.xendit.co/payment-link/single-payment-link"
     }
   ]
 }
